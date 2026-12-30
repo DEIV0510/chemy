@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.cache/
+.env
+.env.*
+.vercel/
+.netlify/
+*.log
+.DS_Store
+Thumbs.db
+
+# Material recibido por WhatsApp: no se publica
+/WhatsApp *
+*.zip
+*.mp4

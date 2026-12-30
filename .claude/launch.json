@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "chemy", "runtimeExecutable": "node", "runtimeArgs": ["herramientas/servidor.mjs", "--vigilar"], "port": 4173 }
+  ]
+}

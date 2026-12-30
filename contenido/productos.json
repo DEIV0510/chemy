@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "chemy-uno",
+    "nombre": "CHEMY Uno",
+    "estado": "proximamente",
+    "destacado": true,
+    "precio": null,
+    "resumen": "El primer modelo de la colección CHEMY.",
+    "descripcion": "Estamos preparando sus fotografías y su ficha técnica. Escríbenos y te avisamos cuando esté disponible.",
+    "caracteristicas": [],
+    "accesorios": [],
+    "variantes": [],
+    "fotos": [],
+    "arte": { "trazo": "melena", "semilla": 7, "luz": [0.62, 0.42] }
+  },
+  {
+    "slug": "chemy-dos",
+    "nombre": "CHEMY Dos",
+    "estado": "proximamente",
+    "destacado": true,
+    "precio": null,
+    "resumen": "El segundo modelo de la colección CHEMY.",
+    "descripcion": "Estamos preparando sus fotografías y su ficha técnica. Escríbenos y te avisamos cuando esté disponible.",
+    "caracteristicas": [],
+    "accesorios": [],
+    "variantes": [],
+    "fotos": [],
+    "arte": { "trazo": "cuchillas", "semilla": 21, "luz": [0.4, 0.3] }
+  },
+  {
+    "slug": "chemy-tres",
+    "nombre": "CHEMY Tres",
+    "estado": "proximamente",
+    "destacado": true,
+    "precio": null,
+    "resumen": "El tercer modelo de la colección CHEMY.",
+    "descripcion": "Estamos preparando sus fotografías y su ficha técnica. Escríbenos y te avisamos cuando esté disponible.",
+    "caracteristicas": [],
+    "accesorios": [],
+    "variantes": [],
+    "fotos": [],
+    "arte": { "trazo": "malla", "semilla": 12, "luz": [0.7, 0.25] }
+  }
+]

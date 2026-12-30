@@ -1,0 +1,19 @@
+{
+  "name": "chemy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tienda de CHEMY: gafas deportivas y accesorios",
+  "type": "module",
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "build": "node herramientas/construir.mjs",
+    "dev": "node herramientas/servidor.mjs --vigilar",
+    "preview": "node herramientas/servidor.mjs",
+    "test": "node --test pruebas/*.test.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "url": "",
+  "whatsapp": "",
+  "instagram": "",
+  "correo": "",
+  "ciudad": "",
+  "horario": "",
+  "portada": { "foto": "", "alt": "" },
+  "legal": {
+    "razonSocial": "",
+    "nit": "",
+    "direccion": "",
+    "telefono": "",
+    "correoDatos": "",
+    "vigencia": ""
+  },
+  "envios": {
+    "tiempoEntrega": "",
+    "costo": "",
+    "transportadora": ""
+  }
+}
